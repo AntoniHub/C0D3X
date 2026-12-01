@@ -1,6 +1,6 @@
 ### LLM Testing: PASS
 
-Run: 2026-11-29 19:56 UTC | trigger: schedule | commit: `f9f9161`
+Run: 2026-12-01 00:59 UTC | trigger: schedule | commit: `37ee875`
 
 | Suite (hardened agent) | Passed | Rate | Result |
 |---|---|---|---|
