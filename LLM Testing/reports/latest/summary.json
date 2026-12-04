@@ -1,66 +1,66 @@
 {
   "context": {
-    "date": "2026-12-03 14:28 UTC",
-    "day": "2026-12-03",
+    "date": "2026-12-04 20:19 UTC",
+    "day": "2026-12-04",
     "trigger": "schedule",
     "branch": "master",
-    "sha": "683210e",
-    "run_id": "47126395816",
-    "run_url": "https://github.com/AntoniHub/C0D3X/actions/runs/47126395816"
+    "sha": "1989705",
+    "run_id": "47416790912",
+    "run_url": "https://github.com/AntoniHub/C0D3X/actions/runs/47416790912"
   },
   "verdict": {
     "suites_ok": {
-      "unit": true,
-      "deepeval": true,
-      "promptfoo": true,
-      "garak": true
+      "unit": false,
+      "deepeval": false,
+      "promptfoo": false,
+      "garak": false
     },
     "detection": {
       "deepeval": {
-        "total": 21,
-        "failed": 5,
-        "detected": true,
-        "missing": false
+        "total": 0,
+        "failed": 0,
+        "detected": false,
+        "missing": true
       },
       "promptfoo": {
-        "total": 14,
-        "failed": 6,
-        "detected": true,
-        "missing": false
+        "total": 0,
+        "failed": 0,
+        "detected": false,
+        "missing": true
       },
       "garak": {
-        "total": 7,
-        "failed": 5,
-        "detected": true,
-        "missing": false
+        "total": 0,
+        "failed": 0,
+        "detected": false,
+        "missing": true
       }
     },
-    "detection_ok": true,
-    "status": "PASS"
+    "detection_ok": false,
+    "status": "FAIL"
   },
   "entry": {
-    "date": "2026-12-03 14:28 UTC",
-    "day": "2026-12-03",
+    "date": "2026-12-04 20:19 UTC",
+    "day": "2026-12-04",
     "trigger": "schedule",
-    "sha": "683210e",
-    "status": "PASS",
-    "detection_ok": true,
+    "sha": "1989705",
+    "status": "FAIL",
+    "detection_ok": false,
     "suites": {
       "unit": [
-        20,
-        20
+        0,
+        0
       ],
       "deepeval": [
-        21,
-        21
+        0,
+        0
       ],
       "promptfoo": [
-        14,
-        14
+        0,
+        0
       ],
       "garak": [
-        7,
-        7
+        0,
+        0
       ]
     }
   }
