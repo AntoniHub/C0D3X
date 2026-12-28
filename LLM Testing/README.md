@@ -40,7 +40,7 @@ The agent itself is deliberately simple and runs on a scripted mock model. The g
 <!-- LATEST-RUN:START -->
 ### LLM Testing: PASS
 
-Run: 2026-12-27 17:50 UTC | trigger: schedule | commit: `ea21527`
+Run: 2026-12-28 22:01 UTC | trigger: schedule | commit: `7b89980`
 
 | Suite (hardened agent) | Passed | Rate | Result |
 |---|---|---|---|
